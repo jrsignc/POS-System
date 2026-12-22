@@ -39,14 +39,14 @@ bool login() {
     }
 
     password[i] = '\0';
-    cout << endl;
+    cout << "\n" endl;
 
-    if (strcmp(username, "cashier1") == 0 &&
-        strcmp(password, "Mang1") == 0) {
+    if (strcmp(username, "Joross") == 0 &&
+        strcmp(password, "admin123") == 0) {
 
-        cashierName = "Cashier 1";
+        cashierName = "Admin 1";
         cout << "\nLogin Successful!\n";
-        cout << "Welcome, Cashier 1!\n";
+        cout << "Welcome, Admin 1!\n";
         return true;
     }
 
@@ -61,7 +61,8 @@ bool login() {
 
     else {
         cout << "\nInvalid username or password!\n";
-        return false;
+        return 0;
     }
 }
+
 #endif
